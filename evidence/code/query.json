@@ -1,0 +1,52 @@
+{
+  "server": {
+    "name": "knolo",
+    "version": "0.2.4"
+  },
+  "request": {
+    "query": "protected suffix provenance",
+    "imageIds": [
+      "icu-review"
+    ],
+    "limit": 3
+  },
+  "result": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "icu-review",
+        "objectId": "sha256-c6946959bdf7486da0eb587c284b0de43d72e325320c7a17a64114ba70960692",
+        "kind": "chunk",
+        "excerpt": "# Parcel Notice | Protected suffix and field provenance\n\nUse plain text with exactly one {store} and one {code}. The last parsed item must be the code argument. A literal space, ASCII colon or Chinese colon must immediately precede it. Reject styles, repeated arguments, punctuation after the code, and a code joined to another word. Preserve the code as six ASCII digits in a string. Reject any other character, including a trailing line feed. Never parse it as an integer.\n\nIf the store is `North 042716` and the code is `042716`, dropping the code field can leave text that still ends in the right digits. Check the originating argument and the complete rendered suffix. A substring match cannot identify the source field.\n\nFor an oversized message, select only a shorter template already approved by a human for the same locale. For example, `{store} 取件码 {code}` takes 77 bytes with the sample values on card 06. Render it from the original inputs. Repeat the field and size checks before release. Never truncate the body, code or serialized bytes. If no approved version passes, withhold delivery.\n",
+        "start": 0,
+        "end": 1109,
+        "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+        "planRoot": "sha256-976015d8e2a07b189b29d540e1c907fb56e86d0e337f2eaf645d1b81c0f40ef1",
+        "resultRoot": "sha256-408e8ebb006b6434367233f7ec6ff925738eebf456bb7d53b0b5ca254db0ad69",
+        "receiptId": "qr_2b63e02231274b9d97bc53b0",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "icu-review",
+        "receiptId": "qr_2b63e02231274b9d97bc53b0",
+        "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+        "planRoot": "sha256-976015d8e2a07b189b29d540e1c907fb56e86d0e337f2eaf645d1b81c0f40ef1",
+        "resultRoot": "sha256-408e8ebb006b6434367233f7ec6ff925738eebf456bb7d53b0b5ca254db0ad69",
+        "match": "all"
+      }
+    ]
+  },
+  "card": {
+    "imageId": "icu-review",
+    "objectId": "sha256-c6946959bdf7486da0eb587c284b0de43d72e325320c7a17a64114ba70960692",
+    "kind": "chunk",
+    "content": "# Parcel Notice | Protected suffix and field provenance\n\nUse plain text with exactly one {store} and one {code}. The last parsed item must be the code argument. A literal space, ASCII colon or Chinese colon must immediately precede it. Reject styles, repeated arguments, punctuation after the code, and a code joined to another word. Preserve the code as six ASCII digits in a string. Reject any other character, including a trailing line feed. Never parse it as an integer.\n\nIf the store is `North 042716` and the code is `042716`, dropping the code field can leave text that still ends in the right digits. Check the originating argument and the complete rendered suffix. A substring match cannot identify the source field.\n\nFor an oversized message, select only a shorter template already approved by a human for the same locale. For example, `{store} 取件码 {code}` takes 77 bytes with the sample values on card 06. Render it from the original inputs. Repeat the field and size checks before release. Never truncate the body, code or serialized bytes. If no approved version passes, withhold delivery.\n",
+    "start": 0,
+    "end": 1109,
+    "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6"
+  },
+  "source": "rules/07-code.md",
+  "negativeControlHits": 0
+}

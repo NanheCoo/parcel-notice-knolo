@@ -1,0 +1,19 @@
+{
+  "rebuild": "npm ci && node proof.mjs",
+  "workingDirectory": "per-run staging area",
+  "note": "The script migrates V4 to V5 and applies the read policy after build. It calls the local MCP server over stdio before export.",
+  "commands": [
+    "knolo build",
+    "knolo mount add sha256:b9259883f2e8c8e1dc98f8cd48377ed8cd9802f643b5262c4ed8cc95885fc359 --path icu-review.knolo --config knolo-mcp.json --id icu-review --policy policy.json --agent mcp --audit-dir audit",
+    "knolo-mcp --config knolo-mcp.json",
+    "knolo receipt export qr_c419cbf48d754a31af64c621 --config knolo-mcp.json --out bundle.json",
+    "knolo receipt verify bundle.json --pack icu-review.knolo",
+    "knolo receipt cite bundle.json --pack icu-review.knolo",
+    "knolo receipt export qr_2b63e02231274b9d97bc53b0 --config knolo-mcp.json --out code/bundle.json",
+    "knolo receipt verify code/bundle.json --pack icu-review.knolo",
+    "knolo receipt cite code/bundle.json --pack icu-review.knolo",
+    "knolo receipt export qr_115af5726c0a4365824f85b4 --config knolo-mcp.json --out fixtures/bundle.json",
+    "knolo receipt verify fixtures/bundle.json --pack icu-review.knolo",
+    "knolo receipt cite fixtures/bundle.json --pack icu-review.knolo"
+  ]
+}

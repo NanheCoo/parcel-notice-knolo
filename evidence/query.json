@@ -1,0 +1,52 @@
+{
+  "server": {
+    "name": "knolo",
+    "version": "0.2.4"
+  },
+  "request": {
+    "query": "wire budget serialization",
+    "imageIds": [
+      "icu-review"
+    ],
+    "limit": 3
+  },
+  "result": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "icu-review",
+        "objectId": "sha256-b2463f9208c111c1b805fcec0b79d1740e72f74fcc92039ebd3e466462b24fd3",
+        "kind": "chunk",
+        "excerpt": "# Parcel Notice | Wire budget after serialization\n\nThis fictional pickup service budgets the entire compact JSON message in UTF-8 bytes. Render the ICU template with the actual field values first. Measure Buffer.byteLength(JSON.stringify({topic:'pickup',locale,body}), 'utf8') with locale en or zh-Hans. The budget includes keys, separators, the locale, and JSON escaping of quotes and newlines. Equality passes the size check. A single byte over fails.\n\nTry a store written as the JSON string `\"星\\\"桥\\n东\"` and the text code `042716`. The store contains one double quote and one line feed. The two templates below have the same ICU arguments.\n\n- en `Collect at {store}. Code: {code}` uses 80 bytes on the wire.\n- zh-Hans `您的包裹已送达{store}，请凭此取件码领取 {code}` uses 115 bytes on the wire.\n\nAt an illustrative 110-byte cap the second message fails. Its JSON string has only 77 UTF-16 code units and its body alone takes 66 UTF-8 bytes. Both shortcuts would let it through. Clipping five ASCII digits off the body would lose most of the pickup code. Never clip a message to fit. These numbers describe this example only.\n",
+        "start": 0,
+        "end": 1149,
+        "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+        "planRoot": "sha256-cdb724bb9d31eefeaea0305bc3d3363b8a36fca3d4afbd9e18358dbacea357de",
+        "resultRoot": "sha256-358ba1805bfecd403dacd5100716c75367af0a8bba8730b758713e6f324d6ca8",
+        "receiptId": "qr_c419cbf48d754a31af64c621",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "icu-review",
+        "receiptId": "qr_c419cbf48d754a31af64c621",
+        "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+        "planRoot": "sha256-cdb724bb9d31eefeaea0305bc3d3363b8a36fca3d4afbd9e18358dbacea357de",
+        "resultRoot": "sha256-358ba1805bfecd403dacd5100716c75367af0a8bba8730b758713e6f324d6ca8",
+        "match": "all"
+      }
+    ]
+  },
+  "card": {
+    "imageId": "icu-review",
+    "objectId": "sha256-b2463f9208c111c1b805fcec0b79d1740e72f74fcc92039ebd3e466462b24fd3",
+    "kind": "chunk",
+    "content": "# Parcel Notice | Wire budget after serialization\n\nThis fictional pickup service budgets the entire compact JSON message in UTF-8 bytes. Render the ICU template with the actual field values first. Measure Buffer.byteLength(JSON.stringify({topic:'pickup',locale,body}), 'utf8') with locale en or zh-Hans. The budget includes keys, separators, the locale, and JSON escaping of quotes and newlines. Equality passes the size check. A single byte over fails.\n\nTry a store written as the JSON string `\"星\\\"桥\\n东\"` and the text code `042716`. The store contains one double quote and one line feed. The two templates below have the same ICU arguments.\n\n- en `Collect at {store}. Code: {code}` uses 80 bytes on the wire.\n- zh-Hans `您的包裹已送达{store}，请凭此取件码领取 {code}` uses 115 bytes on the wire.\n\nAt an illustrative 110-byte cap the second message fails. Its JSON string has only 77 UTF-16 code units and its body alone takes 66 UTF-8 bytes. Both shortcuts would let it through. Clipping five ASCII digits off the body would lose most of the pickup code. Never clip a message to fit. These numbers describe this example only.\n",
+    "start": 0,
+    "end": 1149,
+    "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6"
+  },
+  "source": "rules/06-wire.md",
+  "negativeControlHits": 0
+}

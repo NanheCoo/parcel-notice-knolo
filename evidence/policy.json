@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "default": "deny",
+  "rules": [
+    {
+      "effect": "allow",
+      "action": "query",
+      "principal": "locale:reviewer"
+    },
+    {
+      "effect": "allow",
+      "action": "read",
+      "principal": "locale:reviewer"
+    }
+  ]
+}

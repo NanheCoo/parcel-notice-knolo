@@ -1,0 +1,105 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b9259883f2e8c8e1dc98f8cd48377ed8cd9802f643b5262c4ed8cc95885fc359",
+    "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6"
+  },
+  "principal": "locale:reviewer",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "locale:reviewer"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "locale:reviewer"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_c419cbf48d754a31af64c621",
+    "createdAt": "2026-12-26T15:32:43.438Z",
+    "imageId": "icu-review",
+    "byteSha256": "b9259883f2e8c8e1dc98f8cd48377ed8cd9802f643b5262c4ed8cc95885fc359",
+    "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+    "caller": {
+      "agentId": "mcp",
+      "sessionId": "locale-lab"
+    },
+    "query": "wire budget serialization",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 18,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 3,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "wire",
+              "phrase": false
+            },
+            {
+              "text": "budget",
+              "phrase": false
+            },
+            {
+              "text": "serialization",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-cdb724bb9d31eefeaea0305bc3d3363b8a36fca3d4afbd9e18358dbacea357de",
+      "hits": [
+        {
+          "objectId": "sha256-b2463f9208c111c1b805fcec0b79d1740e72f74fcc92039ebd3e466462b24fd3",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-358ba1805bfecd403dacd5100716c75367af0a8bba8730b758713e6f324d6ca8"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+      "policyRoot": "sha256-5941c7f822016d3e15842b4ee467349d341fd63f759b04e75a6211b4504d2bf3",
+      "planRoot": "sha256-cdb724bb9d31eefeaea0305bc3d3363b8a36fca3d4afbd9e18358dbacea357de",
+      "principal": "locale:reviewer",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-b2463f9208c111c1b805fcec0b79d1740e72f74fcc92039ebd3e466462b24fd3",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-9da02ec1fc0f40b152019c22506c99eafe89bcc6dfbf11b0cacb2b4c3a833851"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-b2463f9208c111c1b805fcec0b79d1740e72f74fcc92039ebd3e466462b24fd3",
+        "start": 0,
+        "end": 1149
+      }
+    ],
+    "recordDigest": "sha256-11f693ad234a171518860c40d381de804387258ef61cb1d340c517224017aecc"
+  }
+}

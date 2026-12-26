@@ -1,0 +1,161 @@
+[
+  {
+    "id": "source",
+    "profile": "en",
+    "limit": 103,
+    "action": "primary",
+    "first": {
+      "units": 28,
+      "bodyBytes": 34,
+      "packetBytes": 76,
+      "spare": 27
+    }
+  },
+  {
+    "id": "translated",
+    "profile": "zh",
+    "limit": 103,
+    "action": "compact",
+    "first": {
+      "units": 25,
+      "bodyBytes": 63,
+      "packetBytes": 110,
+      "spare": -7
+    },
+    "short": {
+      "units": 13,
+      "bodyBytes": 27,
+      "packetBytes": 74,
+      "spare": 29
+    }
+  },
+  {
+    "id": "plain",
+    "profile": "zh",
+    "limit": 103,
+    "action": "primary",
+    "first": {
+      "units": 24,
+      "bodyBytes": 56,
+      "packetBytes": 103,
+      "spare": 0
+    }
+  },
+  {
+    "id": "quoted",
+    "profile": "zh",
+    "limit": 103,
+    "action": "compact",
+    "first": {
+      "units": 24,
+      "bodyBytes": 56,
+      "packetBytes": 104,
+      "spare": -1
+    },
+    "short": {
+      "units": 12,
+      "bodyBytes": 20,
+      "packetBytes": 68,
+      "spare": 35
+    }
+  },
+  {
+    "id": "newline",
+    "profile": "zh",
+    "limit": 103,
+    "action": "compact",
+    "first": {
+      "units": 24,
+      "bodyBytes": 56,
+      "packetBytes": 104,
+      "spare": -1
+    },
+    "short": {
+      "units": 12,
+      "bodyBytes": 20,
+      "packetBytes": 68,
+      "spare": 35
+    }
+  },
+  {
+    "id": "emoji",
+    "profile": "zh",
+    "limit": 103,
+    "action": "compact",
+    "first": {
+      "units": 29,
+      "bodyBytes": 71,
+      "packetBytes": 118,
+      "spare": -15
+    },
+    "short": {
+      "units": 17,
+      "bodyBytes": 35,
+      "packetBytes": 82,
+      "spare": 21
+    }
+  },
+  {
+    "id": "exact-short",
+    "profile": "zh",
+    "limit": 74,
+    "action": "compact",
+    "first": {
+      "units": 25,
+      "bodyBytes": 63,
+      "packetBytes": 110,
+      "spare": -36
+    },
+    "short": {
+      "units": 13,
+      "bodyBytes": 27,
+      "packetBytes": 74,
+      "spare": 0
+    }
+  },
+  {
+    "id": "one-short",
+    "profile": "zh",
+    "limit": 73,
+    "action": "hold",
+    "first": {
+      "units": 25,
+      "bodyBytes": 63,
+      "packetBytes": 110,
+      "spare": -37
+    },
+    "short": {
+      "units": 13,
+      "bodyBytes": 27,
+      "packetBytes": 74,
+      "spare": -1
+    },
+    "reason": "both over limit"
+  },
+  {
+    "id": "long",
+    "profile": "zh",
+    "limit": 103,
+    "action": "hold",
+    "first": {
+      "units": 41,
+      "bodyBytes": 107,
+      "packetBytes": 154,
+      "spare": -51
+    },
+    "short": {
+      "units": 29,
+      "bodyBytes": 71,
+      "packetBytes": 118,
+      "spare": -15
+    },
+    "reason": "both over limit"
+  },
+  {
+    "id": "decoy",
+    "profile": "wrong",
+    "limit": 103,
+    "action": "hold",
+    "reason": "unprotected code suffix"
+  }
+]

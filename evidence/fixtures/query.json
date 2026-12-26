@@ -1,0 +1,52 @@
+{
+  "server": {
+    "name": "knolo",
+    "version": "0.2.4"
+  },
+  "request": {
+    "query": "adversarial fixtures coverage",
+    "imageIds": [
+      "icu-review"
+    ],
+    "limit": 3
+  },
+  "result": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "icu-review",
+        "objectId": "sha256-729da15a13a89d33a4aa98dc358e29da05206dc7f5de35eb96ee801858ec11fe",
+        "kind": "chunk",
+        "excerpt": "# Parcel Notice | Adversarial fixtures and coverage\n\nExercise both languages with synthetic data. Combine the longest accepted store value with multibyte characters, emoji, combining marks, double quotes, a backslash and a newline. Measure each resulting message after rendering. Repeat with a limit equal to its encoded size and one byte lower. Keep store length limits and wire limits distinct.\n\nInclude a leading-zero code, a store ending in the same digits, a five-digit string, a trailing newline, full-width digits and an extra character following the placeholder. Check one approved short version that fits and one case where even that version exceeds the limit. Fail closed when the code is invalid, the final field cannot be verified, or every eligible template is too large.\n\nFixtures test selected inputs. They cannot guarantee every possible dynamic value will fit. Check the actual payload on every send. Keep production codes, addresses and customer text out of fixtures and diagnostic logs. A verified query identifies the retrieved rule. It cannot certify delivery.\n",
+        "start": 0,
+        "end": 1082,
+        "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+        "planRoot": "sha256-922e3902fd239bd80170604be2bb37cc8a388d07332d1619e75373cccdbabc84",
+        "resultRoot": "sha256-db924feec24ef5196fb25717606bc0e15f1693ec003326bbaf687d43ab0d4fe3",
+        "receiptId": "qr_115af5726c0a4365824f85b4",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "icu-review",
+        "receiptId": "qr_115af5726c0a4365824f85b4",
+        "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6",
+        "planRoot": "sha256-922e3902fd239bd80170604be2bb37cc8a388d07332d1619e75373cccdbabc84",
+        "resultRoot": "sha256-db924feec24ef5196fb25717606bc0e15f1693ec003326bbaf687d43ab0d4fe3",
+        "match": "all"
+      }
+    ]
+  },
+  "card": {
+    "imageId": "icu-review",
+    "objectId": "sha256-729da15a13a89d33a4aa98dc358e29da05206dc7f5de35eb96ee801858ec11fe",
+    "kind": "chunk",
+    "content": "# Parcel Notice | Adversarial fixtures and coverage\n\nExercise both languages with synthetic data. Combine the longest accepted store value with multibyte characters, emoji, combining marks, double quotes, a backslash and a newline. Measure each resulting message after rendering. Repeat with a limit equal to its encoded size and one byte lower. Keep store length limits and wire limits distinct.\n\nInclude a leading-zero code, a store ending in the same digits, a five-digit string, a trailing newline, full-width digits and an extra character following the placeholder. Check one approved short version that fits and one case where even that version exceeds the limit. Fail closed when the code is invalid, the final field cannot be verified, or every eligible template is too large.\n\nFixtures test selected inputs. They cannot guarantee every possible dynamic value will fit. Check the actual payload on every send. Keep production codes, addresses and customer text out of fixtures and diagnostic logs. A verified query identifies the retrieved rule. It cannot certify delivery.\n",
+    "start": 0,
+    "end": 1082,
+    "stateRoot": "sha256-d382853be270daf9596e53dc923ace6d5d57228bd94c05f20f91a87322ec0ce6"
+  },
+  "source": "rules/08-fixtures.md",
+  "negativeControlHits": 0
+}

@@ -1,0 +1,12 @@
+{
+  "delivery.mode": "{method, select, pickup {取件柜 {eta}} ship {预计 {locker} 送达} other {联系我们}}",
+  "store.stock": "{n, plural, =0 {已售罄} other {库存 # 件}}",
+  "returns.total": "退款 {amount, number, ::currency/CNY}",
+  "cart.empty": "{n, plural, other {购物车有 # 件商品}}",
+  "store.name": "欢迎光临{shop}，{user}你好",
+  "order.link": "<link>查看订单</link> {order}",
+  "alert.text": "更改 {name",
+  "invite.code": "验证码是 {code} {code}",
+  "stock.warning": "{n, plural, other {仅余 # 件}}",
+  "menu.extra": "更多"
+}

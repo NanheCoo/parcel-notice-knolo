@@ -1,0 +1,19 @@
+{
+  "templates": {
+    "en": {"locale":"en","source":"Pick up at {store}. Code: {code}","primary":"Pick up at {store}. Code: {code}"},
+    "zh": {"locale":"zh-Hans","source":"Pick up at {store}. Code: {code}","primary":"您的包裹已送达{store}，请凭取件码领取：{code}","compact":"{store}取件码：{code}"},
+    "wrong": {"locale":"zh-Hans","source":"Pick up at {store}. Code: {code}","primary":"{code}取件码：{store}"}
+  },
+  "cases": [
+    {"id":"source","profile":"en","store":"北门店","code":"042716","limit":103},
+    {"id":"translated","profile":"zh","store":"北门店","code":"042716","limit":103},
+    {"id":"plain","profile":"zh","store":"AB","code":"042716","limit":103},
+    {"id":"quoted","profile":"zh","store":"A\"","code":"042716","limit":103},
+    {"id":"newline","profile":"zh","store":"A\n","code":"042716","limit":103},
+    {"id":"emoji","profile":"zh","store":"月台🧑‍🚀","code":"042716","limit":103},
+    {"id":"exact-short","profile":"zh","store":"北门店","code":"042716","limit":74},
+    {"id":"one-short","profile":"zh","store":"北门店","code":"042716","limit":73},
+    {"id":"long","profile":"zh","store":"超长的取件站名字带有多种符号🧑‍🚀","code":"042716","limit":103},
+    {"id":"decoy","profile":"wrong","store":"042716","code":"042716","limit":103}
+  ]
+}

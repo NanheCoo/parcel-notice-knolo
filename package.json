@@ -1,0 +1,20 @@
+{
+  "name": "parcel-notice",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@formatjs/icu-messageformat-parser": "2.11.4",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4"
+  },
+  "scripts": {
+    "test": "node --test checks.test.mjs",
+    "example": "node parcel.mjs",
+    "rebuild": "node proof.mjs"
+  },
+  "private": true
+}

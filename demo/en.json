@@ -1,0 +1,12 @@
+{
+  "delivery.mode": "{method, select, ship {Arrives {eta}} pickup {Collect at {locker}} other {Contact us}}",
+  "store.stock": "{n, plural, =0 {Sold out} one {One in stock} other {# in stock}}",
+  "returns.total": "Refund {amount, number, ::currency/USD}",
+  "cart.empty": "{n, plural, =0 {Your cart is empty} one {One item} other {# items}}",
+  "store.name": "Hello {user}, welcome to {shop}",
+  "order.link": "View <link>{order}</link>",
+  "alert.text": "Change {name}",
+  "invite.code": "Your code is {code}",
+  "stock.warning": "{n, plural, one {Only {sku} left} other {# items left}}",
+  "palette.alt": "Colour {color}"
+}

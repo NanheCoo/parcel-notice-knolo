@@ -1,0 +1,164 @@
+{
+  "totals": {
+    "pass": 2,
+    "review": 3,
+    "error": 6
+  },
+  "rows": [
+    {
+      "key": "alert.text",
+      "verdict": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "rule": "syntax",
+          "code": "syntax",
+          "at": "/",
+          "detail": "zh-Hans EXPECT_ARGUMENT_CLOSING_BRACE @3"
+        }
+      ]
+    },
+    {
+      "key": "cart.empty",
+      "verdict": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "rule": "branch",
+          "code": "branch",
+          "at": "/plural(n)[=0]",
+          "detail": "missing case"
+        }
+      ]
+    },
+    {
+      "key": "delivery.mode",
+      "verdict": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "rule": "argument",
+          "code": "argument",
+          "at": "/select(method)[ship]/argument(eta)",
+          "detail": "expected 1, found 0"
+        },
+        {
+          "severity": "error",
+          "rule": "argument",
+          "code": "argument",
+          "at": "/select(method)[ship]/argument(locker)",
+          "detail": "expected 0, found 1"
+        },
+        {
+          "severity": "error",
+          "rule": "argument",
+          "code": "argument",
+          "at": "/select(method)[pickup]/argument(locker)",
+          "detail": "expected 1, found 0"
+        },
+        {
+          "severity": "error",
+          "rule": "argument",
+          "code": "argument",
+          "at": "/select(method)[pickup]/argument(eta)",
+          "detail": "expected 0, found 1"
+        }
+      ]
+    },
+    {
+      "key": "invite.code",
+      "verdict": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "rule": "argument",
+          "code": "argument",
+          "at": "/argument(code)",
+          "detail": "expected 1, found 2"
+        }
+      ]
+    },
+    {
+      "key": "menu.extra",
+      "verdict": "review",
+      "issues": [
+        {
+          "severity": "review",
+          "rule": "catalog",
+          "code": "extra",
+          "at": "/",
+          "detail": "extra target key"
+        }
+      ]
+    },
+    {
+      "key": "order.link",
+      "verdict": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "rule": "argument",
+          "code": "argument",
+          "at": "/tag(link)/argument(order)",
+          "detail": "expected 1, found 0"
+        },
+        {
+          "severity": "error",
+          "rule": "argument",
+          "code": "argument",
+          "at": "/argument(order)",
+          "detail": "expected 0, found 1"
+        }
+      ]
+    },
+    {
+      "key": "palette.alt",
+      "verdict": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "rule": "catalog",
+          "code": "missing",
+          "at": "/",
+          "detail": "missing target key"
+        }
+      ]
+    },
+    {
+      "key": "returns.total",
+      "verdict": "review",
+      "issues": [
+        {
+          "severity": "review",
+          "rule": "argument",
+          "code": "style",
+          "at": "/number(amount)",
+          "detail": "format changed; compare units, currency and precision"
+        }
+      ]
+    },
+    {
+      "key": "stock.warning",
+      "verdict": "review",
+      "issues": [
+        {
+          "severity": "review",
+          "rule": "plural",
+          "code": "plural",
+          "at": "/plural(n)[one]",
+          "detail": "branch-specific payload may be lost in Chinese other"
+        }
+      ]
+    },
+    {
+      "key": "store.name",
+      "verdict": "pass",
+      "issues": []
+    },
+    {
+      "key": "store.stock",
+      "verdict": "pass",
+      "issues": []
+    }
+  ]
+}
